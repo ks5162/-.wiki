@@ -1,4 +1,4 @@
 
 みまもりGPS
-    - URL
-    - 概要
+    - (http://www.softbank.jp/mobile/service/mimamorigps/)
+    - 
